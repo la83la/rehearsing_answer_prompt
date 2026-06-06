@@ -1,0 +1,7 @@
+Below are the questions during the earnings call:
+{Question}
+
+Before the earnings call, the executive prepared remarks:
+{Prepare Remarks}
+
+Assume the role of a company executive and provide an oral response in English narrative format, without paragraphs:

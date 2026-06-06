@@ -1,0 +1,17 @@
+Task: Evaluate an answer to the question using the following criteria.
+
+Question Asked: {Question}
+
+Answer Provided: {Answer}
+
+1. Concreteness (1-10): Assess how specific and detailed the answer is.
+- 1: Extremely vague, lacking specific details or examples.
+- 5: Provides moderate detail and examples but could be more specific.
+- 10: Exceptionally detailed, with clear, specific examples or data supporting the points.
+
+2. Information Richness (1-10): Gauge the breadth of the information provided.
+- 1: Offers minimal useful information, background, or analysis.
+- 5: Contains a fair amount of information and analysis but lacks breadth in crucial areas.
+- 10: Highly informative, with comprehensive background, detailed analysis, and insightful commentary.
+
+Score each criterion based on how well the answer meets these benchmarks, adjusting scores between 1, 5, and 10 as needed.
